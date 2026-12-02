@@ -36,7 +36,7 @@ module.exports = {
 
     if (!fs.existsSync(cacheDir)) fs.mkdirSync(cacheDir);
 
-    const imgLink = "https://files.catbox.moe/pxz0bj.png";
+    const imgLink = "https://imgur.com/a/ELppcT8";
 
     const send = () => {
       api.sendMessage(
