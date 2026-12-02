@@ -7,7 +7,7 @@ module.exports = {
     name: "help",
     aliases: ["menu", "commands"],
     version: "6.4",
-    author: "EryXenX",
+    author: "Ry Samir",
     shortDescription: "Show all commands",
     longDescription: "Show all commands in clean UI",
     category: "system",
